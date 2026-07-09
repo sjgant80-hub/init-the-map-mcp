@@ -1,0 +1,28 @@
+{
+  "name": "@ai-native-solutions/init-the-map-mcp",
+  "version": "1.0.0",
+  "description": "init-the-map MCP server · stdio wrapper around @ai-native-solutions/init-the-map-sdk",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "init-the-map-mcp": "src/index.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["init-the-map", "mcp", "model-context-protocol", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/init-the-map-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@ai-native-solutions/init-the-map-sdk": "^1.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
